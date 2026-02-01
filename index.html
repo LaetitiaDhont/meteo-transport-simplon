@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Application Météo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="app">
+
+    <!-- Écran de chargement -->
+    <div id="loading" class="hidden">
+      <p>Chargement des données météo...</p>
+    </div>
+
+    <!-- Écran d'erreur -->
+    <div id="error" class="hidden error">
+      <p id="errorMessage"></p>
+    </div>
+
+    <!-- Contenu principal -->
+    <div id="content" class="hidden screen">
+
+      <header id="header">
+        <div id="dateTime"></div>
+      </header>
+
+      <main>
+
+        <!-- Carte principale météo -->
+        <section id="mainCard">
+          <h1 id="city"></h1>
+          
+          <img
+            id="dayIcon"
+            src=""
+            alt="Icon day/night"
+            width="200"
+            height="200"
+          />
+          <p id="description"></p>
+          <p id="temp"></p>
+        </section>
+
+        <!-- Informations complémentaires -->
+        <section id="metricsBox">
+          <p id="max_temp"></p>
+          <p id="min_temp"></p>
+          <p id="windspeed"></p>
+        </section>
+
+      </main>
+
+    </div>
+
+  </div>
+
+  <!-- Script -->
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
