@@ -4,6 +4,7 @@ au travers d'un fichier JSON.
 
 ## Commment l'utiliser ?
 1 - Renseigner le fichier **config.json** avec la latitude et longitude (au format Integer) et la ville (au format String).
+
 2 - Dans VSCode, ouvrir le fichier **index.html** en localhost en utilisant l'extension Live Server (clic droit > Open with Live Server)
 
 ## Outils et langages utilisés
